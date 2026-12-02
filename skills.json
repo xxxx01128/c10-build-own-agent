@@ -1,0 +1,64 @@
+{
+  "research-scanner": {
+    "uses": 14,
+    "deltas": [
+      -0.13,
+      0.0,
+      -0.17,
+      0.08,
+      -0.125
+    ],
+    "last_used": "2026-12-02",
+    "status": "active"
+  },
+  "kstar-aar": {
+    "uses": 11,
+    "deltas": [
+      0.05,
+      0.09,
+      -0.22
+    ],
+    "last_used": "2026-11-29",
+    "status": "active"
+  },
+  "paper-skeleton": {
+    "uses": 7,
+    "deltas": [
+      0.06,
+      0.09,
+      -0.22
+    ],
+    "last_used": "2026-11-24",
+    "status": "active"
+  },
+  "benchmark-debug": {
+    "uses": 9,
+    "deltas": [
+      -0.05,
+      0.04,
+      -0.19
+    ],
+    "last_used": "2026-11-27",
+    "status": "active"
+  },
+  "wechat-pipeline": {
+    "uses": 16,
+    "deltas": [
+      0.03,
+      0.0,
+      -0.1
+    ],
+    "last_used": "2026-11-25",
+    "status": "active"
+  },
+  "weekly-planning": {
+    "uses": 13,
+    "deltas": [
+      0.08,
+      0.12,
+      -0.15
+    ],
+    "last_used": "2026-12-01",
+    "status": "active"
+  }
+}

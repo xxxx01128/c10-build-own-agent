@@ -1,0 +1,10 @@
+type,title,url
+paper,MemGPT: Towards LLMs as Operating Systems,https://arxiv.org/abs/2310.08560
+paper,A-MEM: Agentic Memory for LLM Agents,https://arxiv.org/abs/2502.12110
+repo,Claude Code Skills 文档,https://docs.claude.com/en/docs/claude-code/skills
+doc,Obsidian 双链笔记官方文档,https://help.obsidian.md/Linking+notes+and+files
+blog,PARA 方法原始说明（二手整理）,https://example.com/para-summary
+media,某营销号：三分钟搭好你的 AI 第二大脑,https://example.com/viral-agent
+repo,LangChain Agent 循环源码,https://github.com/langchain-ai/langchain
+doc,Anthropic：Building effective agents,https://www.anthropic.com/research/building-effective-agents
+media,短视频：智能体记忆到底怎么做,https://example.com/short-video
